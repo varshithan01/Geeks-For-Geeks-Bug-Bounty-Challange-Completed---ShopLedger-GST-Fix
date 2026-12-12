@@ -2,7 +2,7 @@
 
 ShopLedger is an Express app for shop billing, inventory, customer credit (Khata) and reports. It was provided as a GeeksforGeeks "Build with Codex" workshop project. My work is **ticket 1: Invoice & GST mismatch**, completed with Codex.
 
-![Before and after summary](docs/gfg_image2.png)
+![Before and after summary](gfg_image2.png)
 
 ## The bug
 The invoice recalculated GST separately from the order, using the 18% default instead of each item’s HSN rate. For order 1001, the ledger recorded ₹66.90 GST but the invoice showed ₹109.80.
@@ -15,7 +15,7 @@ The invoice recalculated GST separately from the order, using the 18% default in
 | GST | ₹109.80 | ₹66.90 |
 | Invoice total | ₹719.80 | ₹676.90 |
 
-![Corrected invoice for order 1001](docs/screenshot_geekforgeeks.png)
+![Corrected invoice for order 1001](screenshot_geekforgeeks.png)
 
 ## Run it
 
