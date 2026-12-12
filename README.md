@@ -2,7 +2,9 @@
 
 ShopLedger is an Express app for shop billing, inventory, customer credit (Khata) and reports. It was provided as a GeeksforGeeks "Build with Codex" workshop project. My work is **ticket 1: Invoice & GST mismatch**, completed with Codex.
 
-![Before and after summary](Geeksforgeeks_image1.gif)
+<p align="center">
+  <img src="Geeksforgeeks_image1.gif" alt="Bug Bounty Challenge poster" width="400">
+</p>
 
 ![Before and after summary](gfg_image2.png)
 
