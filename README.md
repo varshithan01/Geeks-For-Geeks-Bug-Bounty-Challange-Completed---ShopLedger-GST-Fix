@@ -19,8 +19,9 @@ The invoice recalculated GST separately from the order, using the 18% default in
 | GST | ₹109.80 | ₹66.90 |
 | Invoice total | ₹719.80 | ₹676.90 |
 
-![Corrected invoice for order 1001](screenshot_geekforgeeks.png)
-
+<p align="center">
+  <img src="screenshot_geekforgeeks.png" alt="Corrected invoice for order 1001" width="500">
+</p>
 ## Run it
 
 ```bash
